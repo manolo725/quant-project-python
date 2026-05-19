@@ -1,0 +1,1 @@
+SMA : Simple Moving Average 
